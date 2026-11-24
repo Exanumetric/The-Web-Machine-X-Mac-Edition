@@ -1,0 +1,8 @@
+{
+    "name" : "The Web Machine X Mac Edition",
+    "OS-Compatibility": "MacOS, BSD and Linux",
+    "Laptop-compatibility": "MacBook, ThinkPad, ThinkBook, Toughbook, Toughpad, Panasonic Let's Note, Chromebook, Framework Laptop",
+    "date": "November 24th 2026",
+    "$schema": "https://swc.rs/schema.json",
+    "version": "0.1"
+}
