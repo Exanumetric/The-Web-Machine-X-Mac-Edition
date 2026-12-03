@@ -8,5 +8,7 @@
     "mobile-compatibility": "iPhone, iPad, Android phone",
     "product-compatibility": "iMac, Mac mini, PC",
     "browser-compatibility": "Google Chrome, Mozilla Firefox, Opera, Chromium, Brave, Vivaldi, Ecosia, Supermium, GNU IceCat and Yahoo! and Safari and all other browser",
-    "requirement": "optional"
+    "requirement": "optional",
+    "exclude-browser-and-OS": "Tor Browser and Tails OS",
+    "exclude-laptop": "Windows Laptop"
 }
